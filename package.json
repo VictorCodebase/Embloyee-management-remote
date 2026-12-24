@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@upstash/redis": "^1.35.3",
+    "mermaid": "^13.0.0",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"

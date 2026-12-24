@@ -49,7 +49,7 @@
     },
     {
         "id": "activity-logger",
-        "name": "Daily Activity Logger",
+        "name": "Internal Activity Logger",
         "version": "v2.2.1",
         "outcome": "Monthly report compilation fell from about 2 hours to under 30 minutes in handover testing.",
         "description": "Offline-first Android app for daily work logs and one-tap DOCX/PDF monthly reports, built during an industrial attachment.",
@@ -71,27 +71,6 @@
         "images": {
             "logo": "/images/daily-logger-logo.png",
             "cover": "/images/daily-logger-banner.png"
-        }
-    },
-    {
-        "id": "commitment-app",
-        "name": "Commitment App",
-        "version": "1.1.0",
-        "outcome": "Adaptive scheduling with light commitment modes keeps habits going on busy days.",
-        "description": "Track commitments and build habits with recurring goals and morning commitments.",
-        "status": "upcoming",
-        "tags": ["Mobile", "Habits"],
-        "stack": ["React Native", "Expo", "SQLite"],
-        "platforms": [
-            { "name": "Android", "release_date": "14/04/2026", "link": null }
-        ],
-        "links": {
-            "documentation": "/docs/commitment-app",
-            "repository": "https://github.com/VictorCodebase/Commitment-app"
-        },
-        "images": {
-            "logo": "/commitment-app/logo.png",
-            "cover": "/commitment-app/commitment-app-banner.png"
         }
     }
 ]
